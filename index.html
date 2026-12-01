@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f8e9ed" />
+  <meta name="description" content="32 días de sorpresas para empezar un año nuevo juntas." />
+  <title>Para Dariana ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <span class="tiny-brand">UN DETALLE CADA DÍA <span>♡</span></span>
+      <button id="themeToggle" class="icon-button" aria-label="Cambiar tema" title="Cambiar tema">☾</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="sparkle sparkle-one">✦</div><div class="sparkle sparkle-two">♡</div>
+        <p class="eyebrow">UN CALENDARIO HECHO CON AMOR</p>
+        <h1>Dariana<span>♡</span></h1>
+        <p class="from">De parte de <strong>MARÍA</strong></p>
+        <p class="intro">32 días de sorpresas para empezar un año nuevo juntas.<br>Porque no hay mejor manera de empezar 2027 que contigo. ❤️</p>
+        <div class="stats">
+          <div><strong id="todayStat">—</strong><span>HOY</span></div>
+          <div><strong id="countdownStat">—</strong><span>DÍAS PARA AÑO NUEVO</span></div>
+          <div><strong id="openedStat">0</strong><span>PUERTAS ABIERTAS</span></div>
+        </div>
+      </section>
+
+      <section class="calendar-section">
+        <div class="section-heading">
+          <div><p class="eyebrow">DICIEMBRE 2026 · ENERO 2027</p><h2>Un poquito de nosotras</h2></div>
+          <span class="heart-mark">♡</span>
+        </div>
+        <div id="calendar" class="calendar-grid" aria-live="polite"></div>
+        <p class="calendar-note">Cada puerta guarda un pequeño pedacito de amor. Las sorpresas llegan día a día. ♡</p>
+      </section>
+      <footer>Hecho con todo mi cariño · María para Dariana <span>♡</span></footer>
+    </main>
+  </div>
+
+  <button id="adminFab" class="admin-fab" hidden>✧ Modo María</button>
+
+  <dialog id="surpriseDialog" class="modal">
+    <button class="modal-close" data-close aria-label="Cerrar">×</button>
+    <div id="surpriseContent"></div>
+  </dialog>
+
+  <dialog id="adminDialog" class="modal admin-modal">
+    <button class="modal-close" data-close aria-label="Cerrar">×</button>
+    <div id="adminContent"></div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script type="module" src="/src.js"></script>
+</body>
+</html>

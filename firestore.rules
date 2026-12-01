@@ -1,0 +1,15 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isOwner() {
+      return request.auth != null &&
+        request.auth.token.email == "TU_CORREO";
+    }
+    match /calendars/dariana/days/{dayId} {
+      // Only Maria can read/edit all days. Public visitors can read a day
+      // only once its opening timestamp has arrived.
+      allow read: if isOwner() || (resource.data.openAt <= request.time);
+      allow create, update, delete: if isOwner();
+    }
+  }
+}
